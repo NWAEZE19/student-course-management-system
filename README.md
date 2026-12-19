@@ -224,5 +224,3 @@ SOURCE: No external dataset was used for this project.
 All data in this project is synthetic data created by me for learning and practice purposes.
 
 Prosper Nwaeze. prospernwaeze098@gmail.com🔗 linkedin.com/in/prosper-nwaeze-561273406  | github.com/NWAEZE19
-
-⭐ If you found this project helpful, please consider giving the repository a star!
