@@ -220,7 +220,8 @@ Data Quality Notes
 
 While analysing the sample data, the following issues were identified. They are useful talking points about real-world data cleaning:
 
-SOURCE http://mockaroo.com/
+SOURCE: No external dataset was used for this project.
+All data in this project is synthetic data created by me for learning and practice purposes.
 
 Prosper Nwaeze. prospernwaeze098@gmail.com🔗 linkedin.com/in/prosper-nwaeze-561273406  | github.com/NWAEZE19
 
