@@ -73,20 +73,22 @@ Business Questions Answered
 
 ## 🖼️ queries Preview
 
-### Page 1 – Average Score
-![Page 1 - Average Score](images/average-score.png)
+## 🖼️ Query Results Preview
 
-### Page 2 – Instructors Table
-![Page 2 - Instructors Table](images/page2-instructors-table.png)
+### Average Score per Course
+![Average score per course](images/average-score.png)
 
-### Page 3 – Queries Table
-![Page 2 - Queries Table](images/page3-queries-table.png)
+### Instructors Table
+![Instructors table](images/instructors-table.png)
 
-### Page 4 – Query Table
-![Page 2 - Query Table](images/page4-query-table.png)
+### Students Table
+![Students table](images/students-table.png)
 
-### Page 5 – Students Table
-![Page 2 - Students Table](images/page5-students-table.png)
+### Queries Output (1)
+![Query output showing ...](images/queries-output-1.png)
+
+### Queries Output (2)
+![Query output showing ...](images/queries-output-2.png)
 
 SQL Query Catalogue
 1. Students and their enrolled courses
