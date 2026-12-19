@@ -71,14 +71,10 @@ Business Questions Answered
 15	Recommend the best-performing course (by average score)	Courses, Enrollments, Grades
 16	Recommend the best-performing instructor (by student results)	Instructors, Courses, Enrollments, Grades
 
-## 🖼️ queries Preview
-
-## 🖼️ Query Results Preview
-
 ## 🖼️ Query Results Preview
 
 ### Page 1: Average Score
-![Average score per course](images/page1-average-score.png)
+![Average score](images/page1-average-score.png)
 
 ### Page 2: Instructors Table
 ![Instructors table](images/page2-instructors-table.png)
@@ -86,11 +82,11 @@ Business Questions Answered
 ### Page 3: Students Table
 ![Students table](images/page3-students-table.png)
 
-### Page 4: Queries Output (1)
-![Output of the first set of SQL queries](images/page4-queries-output-1.png)
+### Page 4: Queries Table
+![Queries Table](images/page4-queries-table.png)
 
-### Page 5: Queries Output (2)
-![Output of the second set of SQL queries](images/page5-queries-output-2.png)
+### Page 5: Query Table
+![Query Table](images/page5-query-table.png)
 
 SQL Query Catalogue
 1. Students and their enrolled courses
